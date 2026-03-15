@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Bootstrap.unity
+    guid: ec36bd8a2e0cd3e4cbe247238f158972
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 117e2cc3a2e32439a9068eaba53efdf3, type: 2}

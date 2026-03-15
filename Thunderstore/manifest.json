@@ -1,0 +1,9 @@
+{
+    "name": "CoughingBaby",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/bitmotte/CoughingBaby",
+    "description": "Changes all painting and poster in fraud to be the coughing baby . . .",
+    "dependencies": [
+    	"BepInEx-BepInExPack-5.4.2100"
+    ]
+}

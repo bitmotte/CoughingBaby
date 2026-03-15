@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: a58928d398d8b78e4889826d607491f4
+  m_SerializeEntries:
+  - m_GUID: 9e8ea58e90e016248984abef64a41646
+    m_Address: Assets/045.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ab3b6ce84c332f4b807e561f22bb276
+    m_Address: Assets/118.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d0accfed16cb4048a756905719c460c
+    m_Address: Assets/209.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a972526cd3acf4e9e89d757151120984
+    m_Address: Assets/Stitched_8_2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf7885b8e9215a0b89ebf2f61727fb38
+    m_Address: Assets/ArchangelNamePlateVandalized_png.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9710e7e0c4224da9db7086f91f533d57
+    m_Address: Assets/ArchangelNamePlateRaphael_png.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79289fce1caa08449b06f8b4706fdb9a
+    m_Address: Assets/Archangels Portrait.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88d808cca278993cc9f6d700ba2b08a5
+    m_Address: Assets/ArchangelNamePlateGabriel_png.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3cb581089badf6460b31ca4cae5b1c66
+    m_Address: Assets/GodRoom/Statue.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8545c87b4b716f44986fd4a84d51970f
+    m_Address: Assets/101.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77b9f30d4e11c1a4e938929b84dfe37f
+    m_Address: Assets/161.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a309fd9007e3ccc40be22a4de03ee3a7
+    m_Address: Assets/166.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e89601753c99fa94e90bcc8d8c19151e
+    m_Address: Assets/203.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 436602716bee54c4d8145209523ab41b
+    m_Address: Assets/208.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f49d95394432ff64895cd779ba270497
+    m_Address: Assets/210.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14cf15aba55e2374d908ebc52c37b4d6
+    m_Address: Assets/223.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 977c0486ceeadb945b88a8c32690161e
+    m_Address: Assets/226.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46bbce9b91f3a1749ae804357781fc50
+    m_Address: Assets/285.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d4ceda45f9a57248b6d6a9acdd7972e
+    m_Address: Assets/286.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abb6f7d843fdea446a79363ed3b08c47
+    m_Address: Assets/287.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 26f558f5a3ffdab48b7f14a76b9dfa7d
+    m_Address: Assets/ad_clothes 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fec9e6feae8a494997cb51c06207a49
+    m_Address: Assets/ad_fox 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ba7c4595e9d26e4abe336f7b9194df1
+    m_Address: Assets/ad_wing 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8056586a4860b5ec1b7cb46c433959d8
+    m_Address: Assets/Stitched_8_1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db19fd85e31f615419e8b97b1ab0de2f
+    m_Address: Assets/Plush/DevPlushie (bitmotte).prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9730567c837c97f97ad551facb378ac2
+    m_Address: Assets/ManualReplace/8_1/8_1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb894a2971dfb0d95a465e678b59fa92
+    m_Address: Assets/ArchangelNamePlateMichael_png.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b59987f96ec295d54afa0c001d8f7955
+    m_Address: Assets/ArchangelNamePlatePhanuel_png.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df9b04df0e5eec5f4baf4c72b3b38dae
+    m_Address: Assets/GodRoom/Baby.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c2fca82cfacb34e59e5d8d4928e5f82
+    m_Address: Assets/ManualReplace/8_2/8_2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25fb32e8395516b0982833e1a81e31de
+    m_Address: Assets/ManualReplace/8_2/8_2_add.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0317773747b3e5a0b74e79c5f237025
+    m_Address: Assets/ad_fox 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb44036935d4f9089ab4a5602bb4113d
+    m_Address: Assets/ad_wing 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0267e17ed63e64b61b0c72a467d367c4
+    m_Address: Assets/ad_clothes 1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eed4ae7c635b85695bb838912c3e5222
+    m_Address: Assets/ManualReplace/8_1/HurtbreakDoorbell_35.wav
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f3a4d5ff00398e4ba8776d404638421
+    m_Address: Assets/CityoftheDeadSunPoster.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a57eaa0a1966d7cdac4f00dc10956f0
+    m_Address: Assets/ManualReplace/8_3/8_3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b41801c46f20306aeb11fd85f1646b1c
+    m_Address: Assets/ManualReplace/8_3/8_3_add.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: e2cefb530d5ec345ba37fd5f73204718, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 20b7578c6d5c57a559fc7b35de52f30f, type: 2}
+    - {fileID: 11400000, guid: 9b732783481f9c9659214d810d793b57, type: 2}
