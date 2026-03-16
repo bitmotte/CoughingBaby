@@ -142,11 +142,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9730567c837c97f97ad551facb378ac2
-    m_Address: Assets/ManualReplace/8_1/8_1.prefab
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: eb894a2971dfb0d95a465e678b59fa92
     m_Address: Assets/ArchangelNamePlateMichael_png.png
     m_ReadOnly: 0
@@ -204,6 +199,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b41801c46f20306aeb11fd85f1646b1c
     m_Address: Assets/ManualReplace/8_3/8_3_add.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27135e884b01c8532a7c97471e726d1e
+    m_Address: Assets/ManualReplace/8_1/8_1_test.prefab
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

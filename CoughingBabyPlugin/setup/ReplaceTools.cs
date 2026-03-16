@@ -34,28 +34,54 @@ public static class ReplaceTools
     {
         Replace.MatchedReplacement[] matches = [];
 
-        for (int i = 0; i < rootReplacements.Length; i++)
+        foreach (Transform root in rootTarget)
         {
-            if(rootReplacements[i].name == rootTarget[i].name)
+            foreach (Transform replacement in rootReplacements)
             {
-                //Plugin.Logger.LogInfo(rootReplacements[i].name + " = " + rootTarget[i].name);
-                Replace.MatchedReplacement match = new Replace.MatchedReplacement(rootReplacements[i],rootTarget[i]);
-                if(match.replacer.CompareTag("Spider"))
+                if(root.name == replacement.name)
                 {
-                    match.isExactMatch = true;
-                    matches = [.. matches, match];
+                    Plugin.Logger.LogInfo(root.name + " = " + replacement.name);
+                    Replace.MatchedReplacement match = new Replace.MatchedReplacement(replacement,root);
+                    if(match.replacer.CompareTag("Spider"))
+                    {
+                        match.isExactMatch = true;
+                        matches = [.. matches, match];
+                    }
+                    else
+                    {
+                        matches = [.. matches, match];
+                        matches = [.. matches, .. FindMatchesInChildrenRecursive(GetChildren(match.replacer), GetChildren(match.match))];
+                    }
                 }
                 else
                 {
-                    matches = [.. matches, match];
-                    matches = [.. matches, .. FindMatchesInChildrenRecursive(GetChildren(match.replacer), GetChildren(match.match))];
+                    Plugin.Logger.LogInfo(root.name + " != " + replacement.name);
                 }
             }
-            else
-            {
-                //Plugin.Logger.LogInfo(rootReplacements[i].name + " != " + rootTarget[i].name + " . . .");
-            }
         }
+
+        //for (int i = 0; i < rootReplacements.Length; i++)
+        //{
+        //    if(rootReplacements[i].name == rootTarget[i].name)
+        //    {
+        //        //Plugin.Logger.LogInfo(rootReplacements[i].name + " = " + rootTarget[i].name);
+        //        Replace.MatchedReplacement match = new Replace.MatchedReplacement(rootReplacements[i],rootTarget[i]);
+        //        if(match.replacer.CompareTag("Spider"))
+        //        {
+        //            match.isExactMatch = true;
+        //            matches = [.. matches, match];
+        //        }
+        //        else
+        //        {
+        //            matches = [.. matches, match];
+        //            matches = [.. matches, .. FindMatchesInChildrenRecursive(GetChildren(match.replacer), GetChildren(match.match))];
+        //        }
+        //    }
+        //    else
+        //    {
+        //        //Plugin.Logger.LogInfo(rootReplacements[i].name + " != " + rootTarget[i].name + " . . .");
+        //    }
+        //}
 
         return matches;
     }
